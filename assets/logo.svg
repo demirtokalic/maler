@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="260" viewBox="0 0 980 260" role="img" aria-label="Farbwerk Atelier Logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#EC4899"/>
+    </linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#020617" flood-opacity=".22"/></filter>
+  </defs>
+  <rect width="980" height="260" fill="none"/>
+  <g transform="translate(22,10)" filter="url(#shadow)">
+    <rect width="240" height="240" rx="56" fill="#1F1025"/>
+    
+        <path d="M62 72 H154 C184 72 204 92 204 122 C204 152 184 172 154 172 H124 L92 204 V172 H62 Z" fill="none" stroke="url(#g)" stroke-width="16" stroke-linejoin="round"/>
+        <path d="M92 102 H164 M92 132 H145" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+        <path d="M162 168 C198 188 203 218 176 232 C145 247 126 222 146 198" fill="#F59E0B"/>
+        
+  </g>
+  <text x="300" y="110" font-family="Inter, Arial, sans-serif" font-size="64" font-weight="950" letter-spacing="-2" fill="#1F1025">Farbwerk Atelier</text>
+  <text x="304" y="168" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="900" letter-spacing="3" fill="#EC4899">MALER · LACKIERER · FASSADE</text>
+  <text x="306" y="207" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="3.4" fill="#64748B">GENERIC SALES DEMO · BY DS CONSULTING</text>
+</svg>

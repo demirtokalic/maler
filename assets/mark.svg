@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="0 0 260 260" role="img" aria-label="  Logo">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F59E0B"/>
+      <stop offset="1" stop-color="#EC4899"/>
+    </linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#020617" flood-opacity=".22"/></filter>
+  </defs>
+  <rect width="980" height="260" fill="none"/>
+  <g transform="translate(22,10)" filter="url(#shadow)">
+    <rect width="240" height="240" rx="56" fill="#1F1025"/>
+    
+        <path d="M62 72 H154 C184 72 204 92 204 122 C204 152 184 172 154 172 H124 L92 204 V172 H62 Z" fill="none" stroke="url(#g)" stroke-width="16" stroke-linejoin="round"/>
+        <path d="M92 102 H164 M92 132 H145" stroke="#fff" stroke-width="12" stroke-linecap="round"/>
+        <path d="M162 168 C198 188 203 218 176 232 C145 247 126 222 146 198" fill="#F59E0B"/>
+        
+  </g>
+  </svg>
